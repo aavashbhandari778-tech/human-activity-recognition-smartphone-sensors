@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+HAR_data/
+*.joblib
+*.keras
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.env

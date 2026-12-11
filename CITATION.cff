@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Human Activity Recognition from Smartphone Inertial Signals Using Random Forest and Comparative Classifiers"
+abstract: "Comparison of five classifiers on the UCI HAR dataset and a live smartphone activity recognition pipeline."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/human-activity-recognition-smartphone-sensors"
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - human-activity-recognition
+  - classification
+  - scikit-learn
+references:
+  - type: dataset
+    title: "Human Activity Recognition Using Smartphones"
+    authors:
+      - family-names: Reyes-Ortiz
+        given-names: Jorge
+      - family-names: Anguita
+        given-names: Davide
+      - family-names: Ghio
+        given-names: Alessandro
+      - family-names: Oneto
+        given-names: Luca
+      - family-names: Parra
+        given-names: Xavier
+    year: 2013
+    publisher:
+      name: "UCI Machine Learning Repository"
+    doi: "10.24432/C54S4K"
+    license: CC-BY-4.0

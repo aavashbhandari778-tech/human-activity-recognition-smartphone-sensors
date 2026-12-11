@@ -1,0 +1,9 @@
+# Python 3.13; versions used in the re-run of 11 Dec 2026
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+matplotlib==3.11.2
+joblib==1.6.0
+flask==3.1.3
+requests==2.34.2
+pyngrok  # live pipeline in Colab only; version not tested here

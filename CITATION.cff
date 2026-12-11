@@ -9,6 +9,7 @@ authors:
     affiliation: "Seoul Christian University"
 repository-code: "https://github.com/aavashbhandari778-tech/human-activity-recognition-smartphone-sensors"
 version: "1.0.0"
+license: MIT
 date-released: "2026-12-11"
 keywords:
   - machine-learning

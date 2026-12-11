@@ -83,6 +83,7 @@ Figure 2. Fifteen most important features of the Random Forest (notebook cell 10
 ```
 human-activity-recognition-smartphone-sensors/
 ├── README.md
+├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
 ├── notebooks/
@@ -109,4 +110,4 @@ Supervised by Prof. Kishor Kumar Adhikari.
 
 ## Licence
 
-No code licence has been added yet. The UCI HAR dataset keeps its own licence (CC BY 4.0) and is not included here.
+The code is released under the [MIT License](LICENSE). The UCI HAR dataset keeps its own licence (CC BY 4.0) and is not included here.
